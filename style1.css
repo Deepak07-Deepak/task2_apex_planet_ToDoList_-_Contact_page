@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+/* Navbar using Flexbox */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#008080;
+    color:white;
+    padding:15px;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar ul li{
+    margin-left:20px;
+}
+
+.navbar ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Form */
+.form-section{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input{
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    padding:10px;
+    background:#008080;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#006666;
+}
+
+.error{
+    color:red;
+    font-size:14px;
+}
+
+/* Grid Layout */
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+.box{
+    background:#009688;
+    color:white;
+    padding:40px;
+    text-align:center;
+    border-radius:10px;
+}
+
+/* To-do List */
+.todo-section{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+#taskList li{
+    margin:10px 0;
+    display:flex;
+    justify-content:space-between;
+    background:#eee;
+    padding:10px;
+}
+
+/* Responsive Design */
+@media(max-width:768px){
+    .navbar{
+        flex-direction:column;
+    }
+
+    .grid-container{
+        grid-template-columns:1fr;
+    }
+}

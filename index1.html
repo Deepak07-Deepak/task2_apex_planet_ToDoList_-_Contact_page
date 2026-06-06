@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page and To-Do_List</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>My Website</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="form-section">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter Name">
+            <span class="error" id="nameError"></span>
+
+            <input type="email" id="email" placeholder="Enter Email">
+            <span class="error" id="emailError"></span>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Responsive Grid Layout -->
+    <section class="grid-container">
+        <div class="box">Portfolio</div>
+        <div class="box">Services</div>
+        <div class="box">Projects</div>
+        <div class="box">Contact</div>
+    </section>
+
+    <!-- To-Do List -->
+    <section class="todo-section">
+        <h2>To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <script src="script1.js"></script>
+</body>
+</html>
